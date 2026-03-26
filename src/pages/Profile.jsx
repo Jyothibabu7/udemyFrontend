@@ -2,7 +2,7 @@ import React from 'react'
 
 const Profile = () => {
   return (
-    <h1>Profile page</h1>
+    <h1>Profile page info</h1>
   )
 }
 
