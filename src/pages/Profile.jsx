@@ -2,7 +2,12 @@ import React from 'react'
 
 const Profile = () => {
   return (
-    <h1>Profile page info</h1>
+    <div>
+    <h1>Profile info</h1>
+    <h1>harsha profile </h1>
+    </div>
+
+    
   )
 }
 
